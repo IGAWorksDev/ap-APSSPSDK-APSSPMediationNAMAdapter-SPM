@@ -38,7 +38,7 @@
 
 GFPSDK `8.27.1` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -55,7 +55,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.27.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -72,7 +72,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.26.1` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -89,7 +89,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.25.1` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -106,7 +106,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.25.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -123,7 +123,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.24.6` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -140,7 +140,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.24.5` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -157,7 +157,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.24.3` 대응 · SPM 개별 배포 시작
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -182,7 +182,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.24.2` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -207,7 +207,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.24.1` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -232,7 +232,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.24.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -257,7 +257,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.23.3` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -282,7 +282,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.23.2` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -307,7 +307,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.23.1` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -332,7 +332,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.23.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -357,7 +357,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.22.1` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -382,7 +382,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.22.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -407,7 +407,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.21.3` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -432,7 +432,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.21.2` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -457,7 +457,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.21.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -482,7 +482,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.20.1` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -507,7 +507,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.20.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -532,7 +532,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.19.1` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -557,7 +557,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.19.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -582,7 +582,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.18.4` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -607,7 +607,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.18.1` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -632,7 +632,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.18.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -657,7 +657,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.17.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -682,7 +682,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.16.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -707,7 +707,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.15.1` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -732,7 +732,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.15.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -757,7 +757,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.14.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -782,7 +782,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.13.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -807,7 +807,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.12.1` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -832,7 +832,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.12.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -857,7 +857,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.11.6` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -882,7 +882,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.11.1` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -907,7 +907,7 @@ APSSPSDK `3.4.0` 이상
 
 GFPSDK `8.11.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
